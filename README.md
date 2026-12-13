@@ -2,7 +2,7 @@
 
 A real-time character counter built with HTML, CSS and vanilla JavaScript. It shows how many characters you have typed and how many are left out of 50.
 
-![Character counter screenshot](assets/IMG_7112.jpeg)
+![Character counter screenshot](Assets/IMG_7112.jpeg)
 
 ## Live Demo
 
